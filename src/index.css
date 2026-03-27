@@ -1,0 +1,122 @@
+@import url("https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap");
+
+/* ─── RESET ────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  cursor: none;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input {
+  font-family: inherit;
+}
+
+/* ─── TOKENS ───────────────────────────────────── */
+:root {
+  /* Core palette */
+  --ink: #05060a;
+  --ink1: #0c0d14;
+  --ink2: #111320;
+  --ink3: #181b2e;
+  --ink4: #1f2340;
+  --ink5: #2a2f52;
+  --muted: #6b7299;
+  --dim: #9099c4;
+  --light: #c8cde8;
+  --white: #eef0fa;
+
+  /* Brand */
+  --blue: #4f7cff;
+  --blue-d: #3a62e0;
+  --blue-l: #7fa1ff;
+  --purple: #8b5cf6;
+  --purple-d: #7040e0;
+  --purple-l: #a78bfa;
+  --violet: #6d28d9;
+
+  /* Glow / glass */
+  --glow-b: rgba(79, 124, 255, 0.18);
+  --glow-p: rgba(139, 92, 246, 0.18);
+  --glass: rgba(255, 255, 255, 0.035);
+  --glass2: rgba(255, 255, 255, 0.055);
+  --border: rgba(255, 255, 255, 0.07);
+  --border2: rgba(255, 255, 255, 0.12);
+
+  /* Gradients */
+  --grad: linear-gradient(135deg, var(--blue), var(--purple));
+  --grad2: linear-gradient(135deg, var(--purple), var(--violet));
+  --grad-t: linear-gradient(135deg,
+      rgba(79, 124, 255, 0.15),
+      rgba(139, 92, 246, 0.15));
+
+  /* Type */
+  --sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --mono: "JetBrains Mono", "Courier New", monospace;
+
+  /* Radii */
+  --r4: 4px;
+  --r8: 8px;
+  --r12: 12px;
+  --r16: 16px;
+  --r24: 24px;
+
+  --black: #080a0c;
+  --grey-9: #0f1114;
+  --grey-8: #161a1f;
+  --grey-7: #1e2329;
+  --grey-6: #262d36;
+  --grey-5: #3a4450;
+  --grey-3: #7a8899;
+  --grey-1: #c8d4e0;
+  --white: #eef3f8;
+  --accent: #5a61ed;
+  --accent2: #4f8ef7;
+  --border: rgba(255, 255, 255, 0.06);
+  --border2: rgba(255, 255, 255, 0.1);
+  --r: 14px;
+  --rsm: 8px;
+  --mono: "Geist Mono", "Courier New", monospace;
+  --sans: "Syne", sans-serif;
+}
+
+/* ─── BASE ─────────────────────────────────────── */
+body {
+  background: var(--ink);
+  color: var(--white);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
